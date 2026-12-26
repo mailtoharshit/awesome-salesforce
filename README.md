@@ -167,6 +167,8 @@ The previously popular Mavensmate editor(http://mavensmate.com/) has now ceased 
 
 * [Apex Test Kit](https://github.com/apexfarm/ApexTestKit) - Apex Test Kit can help generate massive sObject data for Apex test classes. It is can help establish arbitrary levels of many-to-one, one-to-many relationships, and also generate field values based on simple rules automatically.
 
+* [Apex Bulk Patterns](https://github.com/secretagent24dev/salesforce-bulk-patterns) - Bulk-safe trigger handler (one query and one DML for 200 records, recursion guard, bypass switch) and Batch Apex with partial success and scheduling, with tests.
+
 ### Developer Utilities
 
 <img src="https://raw.githubusercontent.com/mailtoharshit/awesome-salesforce/master/src/utilities.png" align="right" width="220">
